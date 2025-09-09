@@ -3,6 +3,7 @@ title: End-user resources
 linkTitle: End user
 description: Vendor-agnostic resources for OpenTelemetry users
 weight: 40
+default_lang_commit: 9c0bc6bb28e8da6202cac16c8e1e670e7eea18fe
 ---
 
 Looking to connect with other OpenTelemetry end users in a vendor-agnostic

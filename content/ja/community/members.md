@@ -3,6 +3,7 @@ title: Members of the OpenTelemetry Project
 linkTitle: Members
 weight: 30
 cSpell:ignore: subproject triagers
+default_lang_commit: 9c0bc6bb28e8da6202cac16c8e1e670e7eea18fe
 ---
 
 The OpenTelemetry community consists of many individuals from different

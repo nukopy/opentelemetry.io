@@ -3,6 +3,7 @@ title: Community
 menu: { main: { weight: 40 } }
 cascade:
   type: docs
+default_lang_commit: 9c0bc6bb28e8da6202cac16c8e1e670e7eea18fe
 ---
 
 {{% community-lists %}}

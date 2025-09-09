@@ -2,6 +2,7 @@
 title: Interviews or Feedback Sessions
 description: Help improve OpenTelemetry - share your feedback directly with us!
 weight: 10
+default_lang_commit: 9c0bc6bb28e8da6202cac16c8e1e670e7eea18fe
 ---
 
 One of the core functions of the OpenTelemetry End User SIG is to improve the

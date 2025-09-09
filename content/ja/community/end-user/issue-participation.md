@@ -6,6 +6,7 @@ description: >-
   your votes and comments.
 weight: 5
 cSpell:ignore: triagers upvote
+default_lang_commit: 9c0bc6bb28e8da6202cac16c8e1e670e7eea18fe
 ---
 
 At OpenTelemetry, we're always looking for ways to make it easier for our end

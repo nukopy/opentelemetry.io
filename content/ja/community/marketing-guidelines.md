@@ -3,6 +3,7 @@ title: OpenTelemetry Marketing Guidelines for Contributing Organizations
 linkTitle: Marketing Guidelines
 weight: 999
 cSpell:ignore: devstats
+default_lang_commit: 9c0bc6bb28e8da6202cac16c8e1e670e7eea18fe
 ---
 
 OpenTelemetry (aka OTel) is a collaboration among end-users, adjacent OSS

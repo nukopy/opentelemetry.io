@@ -4,6 +4,7 @@ linkTitle: Slack
 description: >-
   Join a Slack channel to discuss OpenTelemetry with other end users.
 weight: 40
+default_lang_commit: 9c0bc6bb28e8da6202cac16c8e1e670e7eea18fe
 ---
 
 Join our Slack channel to connect with other OpenTelemetry end users!

@@ -5,6 +5,7 @@ github_repo: &repo https://github.com/open-telemetry/community
 path_base_for_github_subdir: tmp/community
 github_project_repo: *repo
 weight: -10
+default_lang_commit: e9411eec532047b73e68acb492ff7dd3e2b91256
 ---
 
 # OpenTelemetry mission, vision, and values

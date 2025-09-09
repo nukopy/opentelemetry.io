@@ -1,5 +1,6 @@
 ---
 title: Events
+default_lang_commit: 9c0bc6bb28e8da6202cac16c8e1e670e7eea18fe
 ---
 
 The OpenTelemetry community participates in and organizes various events
